@@ -3,7 +3,15 @@
 실행:  run_gemini.ps1 (Gemini API) / run_local.ps1 (로컬 모델, API 없음)
 """
 
+import os
+import time
+
 import streamlit as st
+
+# 배포 서버는 UTC라 메시지 시각이 9시간 늦게 보임 → 한국 시간으로 고정 (Windows에는 tzset이 없어 로컬 시간 그대로)
+if hasattr(time, "tzset"):
+    os.environ["TZ"] = "Asia/Seoul"
+    time.tzset()
 
 st.set_page_config(page_title="피싱 예방주사", page_icon=":material/vaccines:", layout="wide",
                    initial_sidebar_state="expanded")
