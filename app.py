@@ -42,7 +42,7 @@ if config.PROVIDER == "ollama":
     with st.spinner("로컬 모델을 준비하고 있습니다"):
         _warm()
     mode_label = f"로컬 모드 · {config.OLLAMA_MODEL}"
-elif not config.API_KEY:
+elif not config.API_KEY and not config.refresh_api_key():
     st.error("GEMINI_API_KEY가 없습니다. 로컬은 .env 파일(.env.example 참고), "
              "Streamlit Cloud는 앱 설정의 Secrets에 넣어 주세요.")
     st.stop()

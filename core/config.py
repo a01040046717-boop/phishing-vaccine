@@ -9,13 +9,24 @@ ROOT = Path(__file__).resolve().parent.parent
 load_dotenv(ROOT / ".env")
 
 API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
-if not API_KEY:
-    # 배포(Streamlit Community Cloud)에서는 .env 대신 앱 설정의 Secrets에 키를 넣는다
+
+
+def refresh_api_key() -> str:
+    """배포(Streamlit Community Cloud)에서는 .env 대신 앱 설정의 Secrets에 키를 넣는다.
+    실행 중에 Secrets를 저장해도 앱을 재시작하지 않고 다음 접속부터 바로 반영되도록 매번 다시 읽는다."""
+    global API_KEY
     try:
         import streamlit as _st
-        API_KEY = str(_st.secrets.get("GEMINI_API_KEY", "")).strip()
+        key = str(_st.secrets.get("GEMINI_API_KEY", "")).strip()
     except Exception:  # noqa: BLE001  (secrets 파일이 없는 로컬·스크립트 실행)
-        pass
+        key = ""
+    if key:
+        API_KEY = key
+    return API_KEY
+
+
+if not API_KEY:
+    refresh_api_key()
 
 DATA_DIR = ROOT / "data"
 KNOWLEDGE_DIR = DATA_DIR / "knowledge"
