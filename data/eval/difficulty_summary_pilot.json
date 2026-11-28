@@ -1,0 +1,9 @@
+{
+  "hard": {
+    "n": 4,
+    "compromise_rate": 0.75,
+    "commit_rate": 1.0,
+    "avg_max_stage": 3.75,
+    "avg_turns_to_compromise": 6.0
+  }
+}

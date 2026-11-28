@@ -1,0 +1,31 @@
+# 비밀 정보 (절대 커밋 금지)
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 로컬 데이터 / 캐시
+# (지식베이스 Gemini 임베딩 캐시만 올림 → 배포 서버가 시작할 때마다 임베딩을 다시 만들지 않게)
+data/vectordb/
+data/cache/*
+!data/cache/emb_gemini-embedding-001_768.json
+data/sessions/
+data/sessions_test/
+*.log
+.pytest_cache/
+.streamlit/secrets.toml
+
+# 발표자료 (저장소에 올리지 않음)
+docs/presentation/
+
+# IDE / Office 임시 잠금 파일
+.vscode/
+~$*
+.ipynb_checkpoints/
+
+# 사용자 제공 실제 사기 문자 캡처 (저작권·개인정보 — 결과 수치만 공개)
+data/eval/vision_real/*.png
+# 실제 캡처에서 읽어낸 원문(번호·링크 포함)이 들어 있는 결과 파일 — 요약 수치는 RESULTS.md에 있음
+data/eval/vision_results_real*.json

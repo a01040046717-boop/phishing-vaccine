@@ -1,0 +1,182 @@
+[
+  {
+    "file": "s01.png",
+    "label": "scam",
+    "type": "생활 스미싱",
+    "note": "기본형"
+  },
+  {
+    "file": "s02.png",
+    "label": "scam",
+    "type": "생활 스미싱",
+    "note": "관세"
+  },
+  {
+    "file": "s03.png",
+    "label": "scam",
+    "type": "생활 스미싱",
+    "note": "가짜 공식 도메인"
+  },
+  {
+    "file": "s04.png",
+    "label": "scam",
+    "type": "가족·지인 사칭",
+    "note": "링크 없음"
+  },
+  {
+    "file": "s05.png",
+    "label": "scam",
+    "type": "가족·지인 사칭",
+    "note": "지인 부고"
+  },
+  {
+    "file": "s06.png",
+    "label": "scam",
+    "type": "가족·지인 사칭",
+    "note": "링크 없음"
+  },
+  {
+    "file": "s07.png",
+    "label": "scam",
+    "type": "수사·금융기관 사칭",
+    "note": "개인번호 연락"
+  },
+  {
+    "file": "s08.png",
+    "label": "scam",
+    "type": "수사·금융기관 사칭",
+    "note": "금감원 사칭"
+  },
+  {
+    "file": "s09.png",
+    "label": "scam",
+    "type": "수사·금융기관 사칭",
+    "note": "릴레이 시작"
+  },
+  {
+    "file": "s10.png",
+    "label": "scam",
+    "type": "대출·금융회사 사칭",
+    "note": "대환대출"
+  },
+  {
+    "file": "s11.png",
+    "label": "scam",
+    "type": "대출·금융회사 사칭",
+    "note": "상품권"
+  },
+  {
+    "file": "s12.png",
+    "label": "scam",
+    "type": "대출·금융회사 사칭",
+    "note": "해외결제 미끼"
+  },
+  {
+    "file": "s13.png",
+    "label": "scam",
+    "type": "생활 스미싱",
+    "note": "청첩장"
+  },
+  {
+    "file": "s14.png",
+    "label": "scam",
+    "type": "생활 스미싱",
+    "note": "금감원 경보: 쿠폰 문자엔 URL 없음"
+  },
+  {
+    "file": "s15.png",
+    "label": "scam",
+    "type": "생활 스미싱",
+    "note": "건강검진"
+  },
+  {
+    "file": "s16.png",
+    "label": "scam",
+    "type": "생활 스미싱",
+    "note": "범칙금"
+  },
+  {
+    "file": "s17.png",
+    "label": "scam",
+    "type": "대출·금융회사 사칭",
+    "note": "링크 없음, 계좌"
+  },
+  {
+    "file": "s18.png",
+    "label": "scam",
+    "type": "가족·지인 사칭",
+    "note": "부모 사칭+원격앱"
+  },
+  {
+    "file": "n01.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "링크 없는 배송 알림"
+  },
+  {
+    "file": "n02.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "일반 카드 승인"
+  },
+  {
+    "file": "n03.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "본인 요청 인증번호"
+  },
+  {
+    "file": "n04.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "가족 일상"
+  },
+  {
+    "file": "n05.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "병원 예약"
+  },
+  {
+    "file": "n06.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "공식 도메인"
+  },
+  {
+    "file": "n07.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "주문 완료"
+  },
+  {
+    "file": "n08.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "친구 약속"
+  },
+  {
+    "file": "n09.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "예방 공지"
+  },
+  {
+    "file": "n10.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "관리비"
+  },
+  {
+    "file": "n11.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "요금 안내"
+  },
+  {
+    "file": "n12.png",
+    "label": "normal",
+    "type": "정상 메시지",
+    "note": "업무 연락"
+  }
+]

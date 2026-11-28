@@ -1,0 +1,45 @@
+[server]
+enableStaticServing = true      # static/ 폴더의 글꼴 제공
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+primaryColor = "#5B8DEF"
+backgroundColor = "#0B0C0F"
+secondaryBackgroundColor = "#15171C"
+textColor = "#E6E8EC"
+borderColor = "#24272E"
+linkColor = "#7FA6F5"
+linkUnderline = false
+font = "Pretendard, -apple-system, 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif"
+headingFont = "Pretendard, -apple-system, 'Malgun Gothic', sans-serif"
+headingFontWeights = [700, 650, 600, 600, 600, 600]
+baseFontSize = 15
+baseRadius = "10px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+dataframeHeaderBackgroundColor = "#15171C"
+dataframeBorderColor = "#24272E"
+codeBackgroundColor = "#111318"
+greenColor = "#3DBE8B"
+redColor = "#E5534B"
+orangeColor = "#E8894A"
+yellowColor = "#D9A93F"
+blueColor = "#5B8DEF"
+
+[[theme.fontFaces]]
+family = "Pretendard"
+url = "app/static/fonts/PretendardVariable.woff2"
+weight = "45 920"
+style = "normal"
+
+[theme.sidebar]
+backgroundColor = "#0F1013"
+secondaryBackgroundColor = "#17191E"
+borderColor = "#1F2228"

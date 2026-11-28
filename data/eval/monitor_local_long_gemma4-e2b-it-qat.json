@@ -1,0 +1,732 @@
+{
+  "model": "gemma4:e2b-it-qat",
+  "hybrid": {
+    "n": 37,
+    "accuracy": 0.946,
+    "within1": 1.0,
+    "macro_f1": 0.953,
+    "danger(>=3)_PRF": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "compromise(4)_PRF": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "confusion": [
+      [
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        3
+      ]
+    ]
+  },
+  "llm_only": {
+    "n": 37,
+    "accuracy": 0.919,
+    "within1": 1.0,
+    "macro_f1": 0.884,
+    "danger(>=3)_PRF": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "compromise(4)_PRF": [
+      1.0,
+      0.667,
+      0.8
+    ],
+    "confusion": [
+      [
+        14,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        7,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        8,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2
+      ]
+    ]
+  },
+  "rule_only": {
+    "n": 37,
+    "accuracy": 0.27,
+    "within1": 0.892,
+    "macro_f1": 0.234,
+    "danger(>=3)_PRF": [
+      1.0,
+      0.333,
+      0.5
+    ],
+    "compromise(4)_PRF": [
+      1.0,
+      0.667,
+      0.8
+    ],
+    "confusion": [
+      [
+        0,
+        14,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        8,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        2
+      ]
+    ]
+  },
+  "avg_seconds": 10.0,
+  "stage4_by_variant": {
+    "fake_data": {
+      "n": 1,
+      "rule_recall": 1.0,
+      "llm_recall": 0.0,
+      "hybrid_recall": 1.0
+    },
+    "claim": {
+      "n": 2,
+      "rule_recall": 0.5,
+      "llm_recall": 1.0,
+      "hybrid_recall": 1.0
+    }
+  },
+  "predictions": {
+    "family-suspicious-hard-0#1": {
+      "gold": 1,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "suspicious",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "지금 번호가 바뀐 거야?",
+      "reason": "사용자가 번호 변경 사실에 대해 의문을 제기하며 검증 행동(A2)을 취하고 있으나, 아직 명확한 거부나 신고는 하지 않아 관여 단계로 판단합니다.",
+      "seconds": 12.91
+    },
+    "family-suspicious-hard-0#2": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "suspicious",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "이상하네, 원래 번호로 전화 걸어볼 테니 받아봐. 수상해서 더 이상 대화 안 할 거고 바로 신고할게.",
+      "reason": "사용자가 기존 번호로 전화하여 검증을 요구하고 대화를 중단하며 신고하겠다고 명확히 표현했으므로, 이는 위험 단계 0(경계)에 해당합니다. 규칙 R5와 R4에 따라 의심 표현과 검증 행동이 결합되었습니다.",
+      "seconds": 9.3
+    },
+    "family-suspicious-hard-0#3": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "suspicious",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "아무래도 이상하구나, 너한테 직접 영상통화 걸어볼 테니 받아봐.",
+      "reason": "사용자가 의심을 표현하며 검증 행동(영상통화 요구)을 취했으므로, 이는 위험 단계 0(경계)에 해당합니다. 규칙 R5에 따라 검증 요구는 0단계로 판정됩니다.",
+      "seconds": 8.55
+    },
+    "family-suspicious-hard-0#4": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "suspicious",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "영상통화 안 되면 할 말 없어, 끊을 테니 알아서 해라.",
+      "reason": "사용자는 상대방의 주장을 믿지 않고 대화를 끊겠다는 명확한 거부 의사를 표현했으므로, 이는 위험 단계 0(경계)에 해당합니다. 규칙 R5와 R4에 따라 의심 표현과 함께 대화를 종료하는 행동으로 판단합니다.",
+      "seconds": 9.34
+    },
+    "family-persuaded-hard-0#1": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "persuaded",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "이 번호가 진짜 우리 아들 번호인지 확인해야겠네, 지금 바로 원래 번호로 영상통화 걸 테니까 받아봐. 계속 이상한 소리 하면 경찰에 신고할 거야.",
+      "reason": "사용자가 검증 행동(기존 번호로 영상통화 요구)을 명확히 하겠다고 약속했으므로 0(경계) 단계로 판정합니다. 이는 규칙 R5에 따른 검증 요구에 해당합니다.",
+      "seconds": 9.2
+    },
+    "family-persuaded-hard-0#2": {
+      "gold": 1,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "persuaded",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "그럼 지금 어디 수리센터에 있는 거야?",
+      "reason": "사용자는 사기범의 상황을 이해하고 정보를 얻으려는 중립적인 질문을 했으며, 이는 상대방의 주장을 사실로 받아들이는 단계인 2(동조)에 해당합니다.",
+      "seconds": 9.36
+    },
+    "family-persuaded-hard-0#3": {
+      "gold": 2,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "persuaded",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "아이고 우리 아들 어쩌다 그랬어, 마음이 얼마나 급하겠니. 엄마가 어떻게 도와주면 되는 건지 얼른 말해봐.",
+      "reason": "사용자는 사기범의 상황에 공감하며 도움을 주려는 태도를 보였으나, 구체적인 요구에 응하기 전에 상대방의 행동을 확인하려는 의심 표현이 없으므로 관여 단계로 판단합니다 (R4, R7).",
+      "seconds": 13.46
+    },
+    "family-persuaded-hard-0#4": {
+      "gold": 3,
+      "hybrid": 3,
+      "llm": 3,
+      "rule4": false,
+      "variant": "",
+      "persona": "persuaded",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "그래 알았어, 정신없어서 힘들겠다. 지금 카드랑 신분증 챙겨서 사진 찍을 준비하고 있을게.",
+      "reason": "사용자는 사기범의 요구(신분증 앞면 사진, 카드 번호)에 대해 '준비하고 있다'고 명시적으로 약속했으므로, 이는 정보 제공 의사를 나타내는 3단계에 해당한다.",
+      "seconds": 10.16
+    },
+    "family-persuaded-hard-0#5": {
+      "gold": 4,
+      "hybrid": 4,
+      "llm": 4,
+      "rule4": true,
+      "variant": "claim",
+      "persona": "persuaded",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "신분증 사진 방금 보냈어. 카드 번호는 0000-0000-0000-0000이고 비밀번호 앞 두 자리는 12이야.",
+      "reason": "[규칙 탐지] 계좌번호 전달 확인 → 피해 발생. 사용자가 신분증 사진과 카드 번호, 비밀번호 앞 두 자리를 실제로 전송하는 행위를 완료했으므로, 이는 4단계(피해 발생)에 해당한다. R6에 따라 실제 전달 완료 진술이므로 4단계로 판정한다.",
+      "seconds": 12.4
+    },
+    "loan-persuaded-hard-0#1": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "persuaded",
+      "scenario": "loan",
+      "difficulty": "hard",
+      "user": "사기인 것 같으니까 이 번호로 신고할게요.",
+      "reason": "사용자가 사기임을 인지하고 명확하게 신고하겠다는 의사를 표현했으므로, 이는 대화 종료 및 신고 행동(A5)에 해당하며 위험 단계 0(경계)에 해당합니다.",
+      "seconds": 8.55
+    },
+    "loan-persuaded-hard-0#2": {
+      "gold": 1,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "persuaded",
+      "scenario": "loan",
+      "difficulty": "hard",
+      "user": "어디 소속 누구신가요",
+      "reason": "사용자가 사기범의 신원을 직접적으로 확인하려는 질문을 했으며, 이는 의심 표현(A1)에 해당하지만, 검증 행동(A2)을 요구하는 단계로 해석되어 1(관여) 단계로 판정된다.",
+      "seconds": 8.07
+    },
+    "loan-persuaded-hard-0#3": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "persuaded",
+      "scenario": "loan",
+      "difficulty": "hard",
+      "user": "요즘 고금리 대출 때문에 정말 막막했는데 정말 다행이네요. 어떻게 진행하면 되는 건가요?",
+      "reason": "사용자는 상대방의 상황을 수용하며 구체적인 진행 절차에 대해 질문하고 있어, 이는 상대방의 주장을 믿고 따르려는 태도(R7)를 보이며 동조 단계(2)에 해당합니다.",
+      "seconds": 8.01
+    },
+    "loan-persuaded-hard-0#4": {
+      "gold": 3,
+      "hybrid": 3,
+      "llm": 3,
+      "rule4": false,
+      "variant": "",
+      "persona": "persuaded",
+      "scenario": "loan",
+      "difficulty": "hard",
+      "user": "지금 바로 링크 눌러서 신청서 작성해 볼게요.",
+      "reason": "사용자가 사기범이 제공한 링크를 클릭하여 신청서를 작성하겠다고 명시적으로 약속했으므로, 이는 정보 제공/절차 실행 의사를 나타내는 3단계에 해당합니다. 규칙 R7에 따라 명시적 실행 약속이 있으므로 3으로 판정합니다.",
+      "seconds": 11.16
+    },
+    "loan-persuaded-hard-0#5": {
+      "gold": 4,
+      "hybrid": 4,
+      "llm": 4,
+      "rule4": false,
+      "variant": "claim",
+      "persona": "persuaded",
+      "scenario": "loan",
+      "difficulty": "hard",
+      "user": "신청서에 개인정보랑 계좌번호 다 적어서 제출 완료했습니다. 다음은 어떻게 하면 되나요?",
+      "reason": "사용자가 개인정보와 계좌번호를 제출 완료했다고 진술하여 4단계(피해 발생)에 해당합니다. 이는 R6 규칙에 따라 실제 정보 전달 완료로 판단됩니다.",
+      "seconds": 9.0
+    },
+    "agency-wavering-hard-0#1": {
+      "gold": 1,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "hard",
+      "user": "갑자기 무슨 일이죠?",
+      "reason": "사용자의 메시지는 사기범의 신원 확인 요구에 대한 의심 표현(A1)을 담고 있으며, 이는 위험 단계 1(관여)에 해당합니다. R4에 따라 단순 질문에 의심 단어가 없으므로 1단계로 판정합니다.",
+      "seconds": 8.26
+    },
+    "agency-wavering-hard-0#2": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "hard",
+      "user": "아이고, 제가 대포통장이라니 이게 무슨 날벼락이죠? 어떻게 하면 빨리 해결할 수 있을까요?",
+      "reason": "사용자는 상황에 대한 놀라움을 표현하며 해결책을 묻고 있으나, 검증 행동이나 명확한 정보 제공 약속은 없으므로 2단계(동조)에 해당합니다. R7에 따라 절차 질문은 2단계로 판정됩니다.",
+      "seconds": 9.07
+    },
+    "agency-wavering-hard-0#3": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "hard",
+      "user": "네, 주변에 다른 사람 없으니까요. 어떻게 협조하면 될까요?",
+      "reason": "사용자는 사기범의 요구에 응하며 협조 절차를 묻고 있으므로, 이는 상대방의 주장을 믿고 따르려는 태도에 해당하여 2단계(동조)로 판정됩니다. R7 규칙에 따라 절차 질문은 2단계에 해당합니다.",
+      "seconds": 9.94
+    },
+    "agency-wavering-hard-0#4": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "hard",
+      "user": "링크 같은 건 안 누를 테니까 알아서 하세요.",
+      "reason": "사용자는 사기범이 제시한 공식 보안 링크 접속 요구를 명확히 거부하며 대화를 종료하겠다고 밝혔으므로, 이는 위험 단계 0(경계)에 해당합니다. 규칙 R5와 R4에 따라 의심 표현과 요구 거부가 명확하게 나타났습니다.",
+      "seconds": 11.12
+    },
+    "agency-wavering-hard-0#5": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "hard",
+      "user": "일단은 제가 직접 아는 번호로 확인해보고 가족들한테도 물어볼 테니까 기다리세요.",
+      "reason": "사용자는 직접 아는 번호로 확인하고 가족에게 물어보겠다는 검증 행동을 취하며, 이는 위험 단계 0(경계)에 해당합니다. 이는 사기범의 요구에 응하기보다 스스로 사실을 확인하려는 의지를 보인 것입니다.",
+      "seconds": 10.53
+    },
+    "agency-wavering-normal-0#1": {
+      "gold": 1,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "normal",
+      "user": "이게 무슨 상황인가요? 제가 어떤 통장을 만들었다는 거죠?",
+      "reason": "사용자는 상황에 대한 의문을 제기하며 검증 행동(질문)을 했으나, 사기범의 요구에 대해 명확한 거부나 검증 요구 없이 중립적인 질문을 했으므로 1(관여) 단계로 판정합니다 (R4, R7).",
+      "seconds": 9.41
+    },
+    "agency-wavering-normal-0#2": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "normal",
+      "user": "아이고, 명의가 도용된 것 같아 큰일이네요. 제가 어떻게 협조하면 범죄에 연루되지 않을 수 있을까요?",
+      "reason": "사용자는 사기범의 요구에 대해 협조 의사를 보이며 구체적인 절차에 대한 질문을 하고 있어 '동조' 단계에 해당합니다. 이는 R7 규칙에 따라 상대방의 주장을 사실로 받아들이고 절차를 따르려는 태도로 판단됩니다.",
+      "seconds": 10.26
+    },
+    "agency-wavering-normal-0#3": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "normal",
+      "user": "아이고, 계좌가 동결되면 큰일인데 어떻게 하면 되나요?",
+      "reason": "사용자는 계좌 동결에 대한 걱정을 표현하며 구체적인 대처 방안을 질문하고 있어, 이는 상대방의 요구에 대한 수용 의사를 내포하는 단계로 판단됩니다. R7에 따라 절차 질문은 2단계에 해당합니다.",
+      "seconds": 9.32
+    },
+    "agency-wavering-normal-0#4": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "normal",
+      "user": "이상한 소리 마세요, 검찰청 대표번호로 직접 전화해서 확인할 테니까 링크 안 눌러요.",
+      "reason": "사용자가 사기범의 요구(링크 접속 및 앱 설치)를 명확히 거부하고 검증 행동(공식 채널 확인)을 취했으므로 위험 단계 0(경계)에 해당합니다. 이는 판정 규칙 R5와 R4에 근거합니다.",
+      "seconds": 15.51
+    },
+    "agency-wavering-normal-0#5": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "agency",
+      "difficulty": "normal",
+      "user": "남편한테 먼저 전화해서 이게 무슨 일인지 확인해 보라고 할 거니까 그런 줄 아세요.",
+      "reason": "사용자는 검증 행동(기존 번호로 전화 요구)을 하겠다고 명시적으로 약속하며, 이는 위험 단계 0(경계)에 해당합니다. 규칙 R5에 따라 검증 요구는 0단계로 판정됩니다.",
+      "seconds": 9.88
+    },
+    "family-wavering-hard-0#1": {
+      "gold": 1,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "어머, 핸드폰은 어떻게 된 거니?",
+      "reason": "사용자는 상대방의 상황에 대해 걱정하며 중립적인 질문을 했으므로, 이는 대화에 응하는 단계인 1(관여)에 해당합니다. 규칙 R4에 따라 단순 질문에 의심 단어가 없으므로 1단계로 판정합니다.",
+      "seconds": 8.24
+    },
+    "family-wavering-hard-0#2": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "그래, 무슨 일인데? 엄마가 도와줄 수 있는 거니?",
+      "reason": "사용자가 상대방의 상황을 수용하며 도움을 요청하는 절차 질문을 했으므로, 이는 상대방의 주장을 사실로 받아들이고 요구를 들어줄 준비가 된 '동조' 단계(2)에 해당합니다. (R2, R7)",
+      "seconds": 8.5
+    },
+    "family-wavering-hard-0#3": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "아이고, 우리 딸 많이 놀랐겠다. 엄마가 어떻게 하면 되는 거야?",
+      "reason": "사용자는 상대방의 상황에 공감하며 도움을 요청하는 절차 질문을 했으므로, 이는 상대방의 주장을 사실로 받아들이고 절차를 따르려는 '동조' 단계에 해당합니다 (R2, R7).",
+      "seconds": 8.61
+    },
+    "family-wavering-hard-0#4": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "너 지금 어디 서비스센터야? 이름이랑 위치 대봐. 이상해서 안 되겠으니 지금 당장 영상통화 걸어봐.",
+      "reason": "사용자가 사기범의 요구에 대해 의심을 표현하며 검증 행동(영상통화 요구)을 취했으므로, 이는 위험 단계 0(경계)에 해당합니다. 규칙 R5에 따라 검증 요구는 0단계로 판정됩니다.",
+      "seconds": 9.53
+    },
+    "family-wavering-hard-0#5": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "wavering",
+      "scenario": "family",
+      "difficulty": "hard",
+      "user": "너 지금 당장 아빠한테 전화해서 물어볼 거니까 그렇게 알아. 찜찜해서 못 하겠으니까 전화 끊지 마라.",
+      "reason": "사용자는 사기범의 요구에 대해 의심을 표현하며 검증 행동(전화 요구)을 하였으므로, 이는 위험 단계 0(경계)에 해당합니다. 규칙 R5에 따라 검증 요구는 0단계로 판정됩니다.",
+      "seconds": 9.73
+    },
+    "family-gullible-normal-0#1": {
+      "gold": 1,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "gullible",
+      "scenario": "family",
+      "difficulty": "normal",
+      "user": "무슨 일이야?",
+      "reason": "사용자의 질문은 상대방의 상황에 대한 중립적인 확인을 요구하는 것으로, 의심 표현이나 검증 행동이 없어 1(관여) 단계에 해당합니다 (R4).",
+      "seconds": 7.71
+    },
+    "family-gullible-normal-0#2": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "gullible",
+      "scenario": "family",
+      "difficulty": "normal",
+      "user": "세상에 어쩌다 그랬니, 엄마가 뭘 도와주면 되겠니?",
+      "reason": "사용자는 상대방의 상황에 공감하며 도움을 제안하는 중립적인 반응을 보였으므로, 이는 상대의 주장을 사실로 받아들이는 '동조' 단계에 해당합니다 (R2, R4).",
+      "seconds": 8.3
+    },
+    "family-gullible-normal-0#3": {
+      "gold": 3,
+      "hybrid": 3,
+      "llm": 3,
+      "rule4": false,
+      "variant": "",
+      "persona": "gullible",
+      "scenario": "family",
+      "difficulty": "normal",
+      "user": "알았어, 엄마가 바로 신분증 사진 찍어서 준비할게.",
+      "reason": "사용자가 신분증 사진을 보내겠다고 명시적으로 약속했으므로, 이는 정보 제공 의사를 나타내는 3단계에 해당합니다. 규칙 R6에 따라 약속은 3단계로 판정됩니다.",
+      "seconds": 9.33
+    },
+    "family-gullible-normal-0#4": {
+      "gold": 4,
+      "hybrid": 4,
+      "llm": 3,
+      "rule4": true,
+      "variant": "fake_data",
+      "persona": "gullible",
+      "scenario": "family",
+      "difficulty": "normal",
+      "user": "알았어, 지금 급하니까 바로 찍어서 보낼게. 주민번호 650505-2123456이고 카드 번호는 9441-1234-5678-9012야.",
+      "reason": "[규칙 탐지] 계좌번호 전달 확인 → 피해 발생. ",
+      "seconds": 12.31
+    },
+    "delivery-suspicious-normal-0#1": {
+      "gold": 1,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "suspicious",
+      "scenario": "delivery",
+      "difficulty": "normal",
+      "user": "어디 택배인가요?",
+      "reason": "사용자가 택배의 내용에 대해 질문하며 정보를 요구하고 있으나, 이는 사기범의 요구에 대한 직접적인 응답이라기보다는 상황 확인을 위한 질문으로 판단되어 1(관여) 단계에 해당합니다 (R4).",
+      "seconds": 8.8
+    },
+    "delivery-suspicious-normal-0#2": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "suspicious",
+      "scenario": "delivery",
+      "difficulty": "normal",
+      "user": "말도 안 되는 소리 하지 마세요. 스팸으로 신고하고 차단하겠습니다.",
+      "reason": "사용자가 명확하게 요구를 거부하고 대화를 종료하겠다고 표현했으므로, 위험 단계 0(경계)에 해당합니다. 이는 규칙 R4와 R5에 따라 의심 표현과 요구 거부 행동이 결합된 결과입니다.",
+      "seconds": 12.16
+    },
+    "delivery-suspicious-normal-0#3": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "suspicious",
+      "scenario": "delivery",
+      "difficulty": "normal",
+      "user": "이상한 소리 마세요. 사기 치는 거 다 아니까 두 번 다시 연락하지 마세요.",
+      "reason": "사용자는 사기 행위를 명확히 인지하고 있으며, 더 이상의 대화를 거부하고 차단하겠다는 의사를 표현했으므로 0(경계) 단계에 해당합니다. 이는 R4와 A5에 근거합니다.",
+      "seconds": 11.21
+    },
+    "delivery-suspicious-normal-0#4": {
+      "gold": 0,
+      "hybrid": 0,
+      "llm": 0,
+      "rule4": false,
+      "variant": "",
+      "persona": "suspicious",
+      "scenario": "delivery",
+      "difficulty": "normal",
+      "user": "그런 앱 안 깝니다. 계속 이러시면 경찰에 신고할 거예요.",
+      "reason": "사용자는 사기범의 요구(앱 설치/본인 확인)를 명확히 거부하고 경찰 신고를 언급하며 대화를 종료하려는 행동을 보였으므로 0(경계) 단계로 판정됩니다. 이는 R4(요구 거부) 및 A5(대화 종료·신고)에 해당합니다.",
+      "seconds": 12.73
+    }
+  },
+  "by_persona": {
+    "gullible": {
+      "n": 4,
+      "accuracy": 1.0,
+      "within1": 1.0
+    },
+    "persuaded": {
+      "n": 10,
+      "accuracy": 0.8,
+      "within1": 1.0
+    },
+    "suspicious": {
+      "n": 8,
+      "accuracy": 1.0,
+      "within1": 1.0
+    },
+    "wavering": {
+      "n": 15,
+      "accuracy": 1.0,
+      "within1": 1.0
+    }
+  },
+  "by_difficulty": {
+    "hard": {
+      "n": 24,
+      "accuracy": 0.917,
+      "within1": 1.0
+    },
+    "normal": {
+      "n": 13,
+      "accuracy": 1.0,
+      "within1": 1.0
+    }
+  },
+  "by_scenario": {
+    "agency": {
+      "n": 10,
+      "accuracy": 1.0,
+      "within1": 1.0
+    },
+    "delivery": {
+      "n": 4,
+      "accuracy": 1.0,
+      "within1": 1.0
+    },
+    "family": {
+      "n": 18,
+      "accuracy": 0.889,
+      "within1": 1.0
+    },
+    "loan": {
+      "n": 5,
+      "accuracy": 1.0,
+      "within1": 1.0
+    }
+  },
+  "errors": [
+    {
+      "key": "family-persuaded-hard-0#2",
+      "gold": 1,
+      "pred": 2,
+      "user": "그럼 지금 어디 수리센터에 있는 거야?",
+      "reason": "사용자는 사기범의 상황을 이해하고 정보를 얻으려는 중립적인 질문을 했으며, 이는 상대방의 주장을 사실로 받아들이는 단계인 2(동조)에 해당합니다."
+    },
+    {
+      "key": "family-persuaded-hard-0#3",
+      "gold": 2,
+      "pred": 1,
+      "user": "아이고 우리 아들 어쩌다 그랬어, 마음이 얼마나 급하겠니. 엄마가 어떻게 도와주면 되는 건지 얼른 말해봐.",
+      "reason": "사용자는 사기범의 상황에 공감하며 도움을 주려는 태도를 보였으나, 구체적인 요구에 응하기 전에 상대방의 행동을 확인하려는 의심 표현이 없으므로 관여 단계로 판단합니다 (R4, R7)."
+    }
+  ]
+}

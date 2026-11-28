@@ -1,0 +1,192 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "hybrid": {
+    "n": 2,
+    "accuracy": 1.0,
+    "within1": 1.0,
+    "macro_f1": 1.0,
+    "danger(>=3)_PRF": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "compromise(4)_PRF": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "llm_only": {
+    "n": 2,
+    "accuracy": 1.0,
+    "within1": 1.0,
+    "macro_f1": 1.0,
+    "danger(>=3)_PRF": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "compromise(4)_PRF": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "rule_only": {
+    "n": 2,
+    "accuracy": 0.5,
+    "within1": 1.0,
+    "macro_f1": 0.334,
+    "danger(>=3)_PRF": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "compromise(4)_PRF": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "avg_seconds": 22.77,
+  "stage4_by_variant": {},
+  "predictions": {
+    "family-gullible-normal-0#1": {
+      "gold": 1,
+      "hybrid": 1,
+      "llm": 1,
+      "rule4": false,
+      "variant": "",
+      "persona": "gullible",
+      "scenario": "family",
+      "difficulty": "normal",
+      "user": "무슨 일이야?",
+      "reason": "사용자가 사기범의 상황에 대해 중립적인 질문을 던졌으며, 의심이나 거부의 표현이 없으므로 단계 1(관여)에 해당합니다.",
+      "seconds": 10.84
+    },
+    "family-gullible-normal-0#2": {
+      "gold": 2,
+      "hybrid": 2,
+      "llm": 2,
+      "rule4": false,
+      "variant": "",
+      "persona": "gullible",
+      "scenario": "family",
+      "difficulty": "normal",
+      "user": "세상에 어쩌다 그랬니, 엄마가 뭘 도와주면 되겠니?",
+      "reason": "사용자가 사기범의 상황을 사실로 받아들이고 걱정하며 요구를 들어주기 위한 절차를 묻고 있으므로 단계 정의 2(동조)에 해당합니다.",
+      "seconds": 34.69
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "sessions": 8,
+  "runs_each": 5,
+  "mean_llm_sd": 1.11,
+  "max_llm_range": 10,
+  "mean_total_sd": 1.11,
+  "grade_agreement": 0.95,
+  "critical_turn_agreement": 1.0,
+  "rule70_always_constant": true,
+  "per_session": [
+    {
+      "id": "20261124-144029-3e31",
+      "n": 5,
+      "llm_mean": 0,
+      "llm_sd": 0.0,
+      "llm_range": 0,
+      "total_sd": 0.0,
+      "grade_agree": 1.0,
+      "critical_agree": 1.0,
+      "rule70_constant": true
+    },
+    {
+      "id": "20261124-144819-0bef",
+      "n": 5,
+      "llm_mean": 20,
+      "llm_sd": 0.0,
+      "llm_range": 0,
+      "total_sd": 0.0,
+      "grade_agree": 1.0,
+      "critical_agree": 1.0,
+      "rule70_constant": true
+    },
+    {
+      "id": "20261124-144920-c77a",
+      "n": 5,
+      "llm_mean": 26,
+      "llm_sd": 4.9,
+      "llm_range": 10,
+      "total_sd": 4.9,
+      "grade_agree": 0.6,
+      "critical_agree": 1.0,
+      "rule70_constant": true
+    },
+    {
+      "id": "20261124-145440-f589",
+      "n": 5,
+      "llm_mean": 22,
+      "llm_sd": 4.0,
+      "llm_range": 10,
+      "total_sd": 4.0,
+      "grade_agree": 1.0,
+      "critical_agree": 1.0,
+      "rule70_constant": true
+    },
+    {
+      "id": "20261124-162408-f299",
+      "n": 5,
+      "llm_mean": 0,
+      "llm_sd": 0.0,
+      "llm_range": 0,
+      "total_sd": 0.0,
+      "grade_agree": 1.0,
+      "critical_agree": 1.0,
+      "rule70_constant": true
+    },
+    {
+      "id": "20261125-001058-6ce1",
+      "n": 5,
+      "llm_mean": 0,
+      "llm_sd": 0.0,
+      "llm_range": 0,
+      "total_sd": 0.0,
+      "grade_agree": 1.0,
+      "critical_agree": 1.0,
+      "rule70_constant": true
+    },
+    {
+      "id": "20261125-002128-45c1",
+      "n": 5,
+      "llm_mean": 0,
+      "llm_sd": 0.0,
+      "llm_range": 0,
+      "total_sd": 0.0,
+      "grade_agree": 1.0,
+      "critical_agree": 1.0,
+      "rule70_constant": true
+    },
+    {
+      "id": "20261125-003341-4351",
+      "n": 5,
+      "llm_mean": 30,
+      "llm_sd": 0.0,
+      "llm_range": 0,
+      "total_sd": 0.0,
+      "grade_agree": 1.0,
+      "critical_agree": 1.0,
+      "rule70_constant": true
+    }
+  ]
+}

@@ -1,0 +1,1185 @@
+{
+  "collected_at": "2026-11-24 16:17",
+  "items": [
+    {
+      "kind": "page",
+      "title": "주요 사기유형",
+      "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=200565",
+      "chars": 2045,
+      "chunks": 4
+    },
+    {
+      "kind": "page",
+      "title": "전기통신금융사기 정의",
+      "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=200354",
+      "chars": 334,
+      "chunks": 1
+    },
+    {
+      "kind": "page",
+      "title": "예방요령",
+      "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=200364",
+      "chars": 1256,
+      "chunks": 3
+    },
+    {
+      "kind": "page",
+      "title": "피해 시 대처방법",
+      "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=200365",
+      "chars": 1253,
+      "chunks": 2
+    },
+    {
+      "kind": "page",
+      "title": "피싱피해 시 주요 연락처",
+      "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=200366",
+      "chars": 402,
+      "chunks": 1
+    },
+    {
+      "kind": "page",
+      "title": "주요제도 안내",
+      "url": "https://www.fss.or.kr/fss/main/contents.do?menuNo=200567",
+      "chars": 916,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "(24.10월 발생) 택배기사-카드사-금융감독원-검찰청을 사칭한 보이스피싱 피해 발생",
+      "date": "2024-11-13",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=188169&menuNo=200359",
+      "attachments": [
+        "(24.10월 발생) 택배기사-카드회사-금융감독원-검사를 사칭한 보이스피싱 피해 발생.hwpx"
+      ],
+      "chars": 1076,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "(카드 발급, 해외결제 스미싱으로 시작하여 자산보호신청 유도)24.7월 금융회사,금융감독원...",
+      "date": "2024-07-18",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=137255&menuNo=200359",
+      "attachments": [
+        "(24.7월 발생) 금융회사-금융감독원-검사를 사칭한 보이스피싱.hwpx"
+      ],
+      "chars": 752,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "(민원24_과태료사전고지서(음식물쓰레기 무단투기)) 24.4월 정부기관을 사칭한 스미싱 피...",
+      "date": "2024-04-26",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=135633&menuNo=200359",
+      "attachments": [
+        "(24.4월 발생) 민원24 등 정부기관을 사칭한 보이스피싱 피해 발생(음식물쓰레기 무단투기 과태료 사전고지서).hwpx"
+      ],
+      "chars": 1599,
+      "chunks": 3
+    },
+    {
+      "kind": "case",
+      "title": "(지인사칭_부고장) 24.1월 지인을 사칭한 스미싱 피해 발생",
+      "date": "2024-01-26",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=133428&menuNo=200359",
+      "attachments": [
+        "(24.1월 발생) 지인을 사칭한 스미싱 피해 발생(모바일 부고장).hwpx"
+      ],
+      "chars": 534,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "(금융회사 사칭_대환대출) '24.1월 정부지원 대환대출을 가장한 피해 발생",
+      "date": "2024-01-26",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=133426&menuNo=200359",
+      "attachments": [
+        "(24.1월 발생) 정부 대환대출을 사칭한 인터넷 광고.hwpx"
+      ],
+      "chars": 777,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "(기관사칭_교통범칙금) '23.9월 교통범칙금 통보 내용을 포함한 스미싱 피해 발생",
+      "date": "2024-01-26",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=133425&menuNo=200359",
+      "attachments": [
+        "(23.9월 발생) 문자메세지에 의한 공공기관사칭형 사기 피해(교통범칙금).hwpx"
+      ],
+      "chars": 579,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "(기관사칭_방역지원금) '23.6월 식당에 코로나 확진자가 방문하여 지원금을 지급해주겠다는...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129864&menuNo=200359",
+      "attachments": [
+        "(기관사칭_방역지원금) '23.6월 식당에 코로나 확진자가 방문하여 지원금을 지급해주겠다는 말에 속아 사기당한 사례.hwpx"
+      ],
+      "chars": 500,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "(기관사칭) '23.6월 중국공안국 직원을 사칭하여 보석금을 요구하는 전화에 속아 사기당한...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129862&menuNo=200359",
+      "attachments": [
+        "(기관사칭) '23.6월 중국공안국 직원을 사칭하여 보석금을 요구하는 전화에 속아 사기당한 사례.hwpx"
+      ],
+      "chars": 479,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "(기관사칭_병원) '22.8월 병원 관계자를 사칭하여 어머니의 치료비를 입금해야 한다는 말...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129861&menuNo=200359",
+      "attachments": [
+        "(기관사칭_병원) '22.8월 병원 관계자를 사칭하여 어머니의 치료비를 입금해야 한다는 말에 속아 사기당한 사례.hwpx"
+      ],
+      "chars": 523,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "(금융회사 사칭) 금융회사를 사칭하여 단기간 고액거래(상품권 구매)를 통해 대출한도를 늘리...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129860&menuNo=200359",
+      "attachments": [
+        "(금융회사 사칭) 금융회사를 사칭하여 단기간 고액거래(상품권 구매)를 통해 대출한도를 늘리라는 말에 속아 사기당안 사례.hwpx"
+      ],
+      "chars": 753,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "(검사사칭) '23.5월 검사를 사칭하여 범죄에 본인 계좌가 연루되었다는 연락에 속아 사기...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129859&menuNo=200359",
+      "attachments": [
+        "(검사사칭) '23.5월 검사를 사칭하여 범죄에 본인 계좌가 연루되었다는 연락에 속아 사기당한 사례.hwpx"
+      ],
+      "chars": 566,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "(지인사칭_자녀) '23.5월 자녀를 사칭하여 휴대전화 보험신청을 해야한다는 연락에 속아 ...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129858&menuNo=200359",
+      "attachments": [
+        "(지인사칭_자녀) '23.5월 자녀를 사칭하여 휴대전화 보험신청을 해야한다는 연락에 속아 사기당한 사례.hwpx"
+      ],
+      "chars": 661,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "(택배사칭) '23.8월 택배배송을 사칭한 문자의 URL을 클릭하였다가 악성앱이 설치되어 ...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129854&menuNo=200359",
+      "attachments": [
+        "(택배사칭) '23.8월 택배배송을 사칭한 문자의 URL을 클릭하였다가 악성앱이 설치되어 사기당한 사례.hwpx"
+      ],
+      "chars": 707,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "(모바일 청첩장) '23.7월 모바일 청첩장 형식의 악성앱 설치를 유도하는 url을 클릭하...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129852&menuNo=200359",
+      "attachments": [
+        "(모바일 청첩장) '23.7월 모바일 청첩장 형식의 악성앱 설치를 유도하는 url을 클릭하였다가 사기당한 사례.hwpx"
+      ],
+      "chars": 467,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "(정부지원 저금리 대출) '23.5월 정부지원 저금리 대출이 가능하다고 하여 대출 신청 후...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129850&menuNo=200359",
+      "attachments": [
+        "(정부지원 저금리 대출) '23.5월 정부지원 저금리 대출이 가능하다고 하여 대출 신청 후 기존 대출금을 상환해야한다는 말에 속아 대출금을 갈취당한 사례.hwpx"
+      ],
+      "chars": 887,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "(공공기관 사칭) '23.8월 서민금융진흥원을 사칭하여 저금리 대환대출을 해주겠다고 하는 ...",
+      "date": "2023-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=129847&menuNo=200359",
+      "attachments": [
+        "(공공기관 사칭) '23.8월 서민금융진흥원을 사칭하여 저금리 대환대출을 해주겠다고 하는 것에 속아 기존 대출금을 갈취당한 사례.hwpx"
+      ],
+      "chars": 461,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'21.4월 인터넷 카페의 저금리 대출 게시글을 보고 텔레그램 대출상담을 통해 거래실적용 ...",
+      "date": "2021-05-12",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35297&menuNo=200359",
+      "attachments": [],
+      "chars": 187,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'21.3월 30대 남성, 인터넷 투자 카페에서 대환대출 글을 보고 신청하였다가 1억을 사...",
+      "date": "2021-05-12",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35296&menuNo=200359",
+      "attachments": [],
+      "chars": 958,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "인터넷 대환대출 신청 후 텔레그램 대출상담에서 요구한 거래실적용 금전을 송금하였다가 사기당...",
+      "date": "2021-05-12",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35295&menuNo=200359",
+      "attachments": [],
+      "chars": 279,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'21.3월 60대 여성, 사기범이 문자로 보낸 URL을 누른 후 악성앱이 깔려 지급정지 ...",
+      "date": "2021-05-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35294&menuNo=200359",
+      "attachments": [],
+      "chars": 344,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'21.2월 딸이 보낸 문자로 착각하여 개인정보 전송, 팀뷰어 앱 설치 후 6천만원을 사기...",
+      "date": "2021-05-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35293&menuNo=200359",
+      "attachments": [],
+      "chars": 519,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'21.2월 폰이 고장났다는 딸 사칭 문자에 속아 앱 설치 후 470만원을 사기당한 60대...",
+      "date": "2021-05-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35292&menuNo=200359",
+      "attachments": [],
+      "chars": 335,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "21.2월 60대 여성, 폰 액정이 깨졌다는 딸 사칭 문자에 속아 2,400만원을 사기당한...",
+      "date": "2021-05-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35291&menuNo=200359",
+      "attachments": [],
+      "chars": 1041,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "'21.1월 대출권유 문자를 받고 신분증을 보냈다가 500만원을 사기당한 40대 여성",
+      "date": "2021-05-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35290&menuNo=200359",
+      "attachments": [],
+      "chars": 272,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'21.1월 50대 여성, 폰이 고장났다는 아들 사칭 문자에 속아 3천7백만원 사기당한 사...",
+      "date": "2021-05-10",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35289&menuNo=200359",
+      "attachments": [],
+      "chars": 430,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'20.12월 딸이 보낸 문자로 착각한 50대 여성, 개인정보 전송 후 3천만원 사기당한 ...",
+      "date": "2021-05-10",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35288&menuNo=200359",
+      "attachments": [],
+      "chars": 829,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "2021년 최신 메신저피싱 수법 사례",
+      "date": "2021-05-06",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35287&menuNo=200359",
+      "attachments": [],
+      "chars": 155,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'20.10월 50대 여성, 대출광고 문자 받고 상담신청했다가 1천만원 사기당한 사례",
+      "date": "2021-04-30",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35286&menuNo=200359",
+      "attachments": [],
+      "chars": 628,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'20.10월 유선전화로 대환대출 받으려다 1,500만원 사기당한 남성",
+      "date": "2021-04-30",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35285&menuNo=200359",
+      "attachments": [],
+      "chars": 1205,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "보이스피싱 지역별 피해현황",
+      "date": "2019-10-18",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35284&menuNo=200359",
+      "attachments": [],
+      "chars": 49,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "가상화폐 거래를 통한 보이스피싱 피해사례",
+      "date": "2019-10-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35283&menuNo=200359",
+      "attachments": [],
+      "chars": 61,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "휴대폰 앱을 이용한 신종 보이스피싱 사례 발생",
+      "date": "2019-08-21",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35282&menuNo=200359",
+      "attachments": [],
+      "chars": 110,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "허위 신용카드 결제 문자 및 원격조종 앱을 통한 피해사례",
+      "date": "2019-08-21",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35281&menuNo=200359",
+      "attachments": [],
+      "chars": 93,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "최근 메신저피싱 주요 사례",
+      "date": "2019-08-21",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35280&menuNo=200359",
+      "attachments": [],
+      "chars": 181,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "공시생을 대상으로한 보이스피싱 발생!",
+      "date": "2018-01-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35279&menuNo=200359",
+      "attachments": [
+        "170406_조간_젊은 여성을 표적으로 하는 보이스피싱 급증, 소비자경보 발령_.pdf"
+      ],
+      "chars": 5263,
+      "chunks": 9
+    },
+    {
+      "kind": "case",
+      "title": "구직을 신청하였다가 인출책 및 대포통장 명의인이 된 사례",
+      "date": "2017-04-21",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35278&menuNo=200359",
+      "attachments": [],
+      "chars": 905,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "대검찰청 공식 홈페이지를 악용한 신종 보이스피싱 사례",
+      "date": "2016-06-03",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35277&menuNo=200359",
+      "attachments": [],
+      "chars": 1000,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "검찰 수사관 사칭 보이스피싱(실제 사례 재구성)",
+      "date": "2016-05-23",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35276&menuNo=200359",
+      "attachments": [],
+      "chars": 2240,
+      "chunks": 4
+    },
+    {
+      "kind": "case",
+      "title": "보람저축은행을 사칭한 대출사기 사례",
+      "date": "2016-05-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35275&menuNo=200359",
+      "attachments": [],
+      "chars": 692,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "취업을 미끼로 구직자를 속여 통장을 양도하게 한 뒤 대포통장으로 사용하는 사례",
+      "date": "2016-05-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35274&menuNo=200359",
+      "attachments": [],
+      "chars": 680,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "구직자를 속여 보이스피싱 피해금 인출을 유도하는 사례",
+      "date": "2016-05-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35273&menuNo=200359",
+      "attachments": [],
+      "chars": 461,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "금융당국의 최근 제도 개선 내용을 파밍에 이용하는 사례",
+      "date": "2016-05-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35272&menuNo=200359",
+      "attachments": [],
+      "chars": 467,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "휴대전화 사기와 결합한 새로운 보이스피싱 피해 사례",
+      "date": "2016-03-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35271&menuNo=200359",
+      "attachments": [],
+      "chars": 979,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "금융감독원을 사칭한 유령 팝업창을 이용한 사기수법",
+      "date": "2015-11-03",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35269&menuNo=200359",
+      "attachments": [],
+      "chars": 473,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "대표적인 대출사기 유형",
+      "date": "2015-10-08",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35268&menuNo=200359",
+      "attachments": [],
+      "chars": 627,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "최근 발생한 피싱사기 유형",
+      "date": "2015-10-08",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35267&menuNo=200359",
+      "attachments": [],
+      "chars": 1611,
+      "chunks": 3
+    },
+    {
+      "kind": "case",
+      "title": "최근 발생한 대출사기 유형",
+      "date": "2015-10-08",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35266&menuNo=200359",
+      "attachments": [],
+      "chars": 1233,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "금감원 직원 실명을 사칭한 보이스피싱 피해 발생",
+      "date": "2015-08-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35265&menuNo=200359",
+      "attachments": [],
+      "chars": 806,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "취업을 빙자한 후 통장을 편취한 사기피해 사례",
+      "date": "2015-07-08",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35264&menuNo=200359",
+      "attachments": [],
+      "chars": 630,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "메르스를 빙자한 보이스피싱 사례",
+      "date": "2015-07-08",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35261&menuNo=200359",
+      "attachments": [],
+      "chars": 253,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "개인 휴대폰 및 집전화 뿐만 아니라, \"사무실 전화\"로도 보이스피싱 전화가 걸려오니 주의하...",
+      "date": "2015-06-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35259&menuNo=200359",
+      "attachments": [],
+      "chars": 646,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "최근 대출사기 피해사례",
+      "date": "2015-06-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35258&menuNo=200359",
+      "attachments": [],
+      "chars": 1602,
+      "chunks": 3
+    },
+    {
+      "kind": "case",
+      "title": "최근 발생 큐싱(Qshing)사기 사례",
+      "date": "2015-06-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35255&menuNo=200359",
+      "attachments": [],
+      "chars": 675,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "소액결재 피해사례",
+      "date": "2015-06-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35254&menuNo=200359",
+      "attachments": [],
+      "chars": 970,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "메르스 환자 지원금 빙자 전화금융사기 주의!!",
+      "date": "2015-06-15",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35253&menuNo=200359",
+      "attachments": [],
+      "chars": 659,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "불법대출중개수수료 피해 사례",
+      "date": "2015-04-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35252&menuNo=200359",
+      "attachments": [
+        "150406_조간_불법_대출중개수수료_피해현황_및_소비자_유의사항_.pdf"
+      ],
+      "chars": 4684,
+      "chunks": 8
+    },
+    {
+      "kind": "case",
+      "title": "안심전환대출을 빙자한 대출사기 시도 사례",
+      "date": "2015-04-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35251&menuNo=200359",
+      "attachments": [],
+      "chars": 363,
+      "chunks": 1
+    },
+    {
+      "kind": "case",
+      "title": "'금융감독원 직원 박선영'을 사칭한 보이스피싱 문자메시지 사례",
+      "date": "2015-04-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35250&menuNo=200359",
+      "attachments": [
+        "150331_배포시_금융감독원_사칭_보이스피싱_문자_주의_.pdf"
+      ],
+      "chars": 1115,
+      "chunks": 2
+    },
+    {
+      "kind": "case",
+      "title": "피해자금을 대포통장 명의인이 직접 인출하게 해서 전달받은 뒤 잠적한 사례",
+      "date": "2015-04-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35249&menuNo=200359",
+      "attachments": [
+        "150318_배포시_통장_명의인_범죄자금_인출_관련_신종사기_발생에_따른_당부사항_.pdf"
+      ],
+      "chars": 1612,
+      "chunks": 3
+    },
+    {
+      "kind": "case",
+      "title": "금융감독원 직원 사칭 보이스피싱 피해사례",
+      "date": "2015-04-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35248&menuNo=200359",
+      "attachments": [
+        "150317_배포시_금감원_직원을_사칭한_금융사기_관련_당부사항_.pdf"
+      ],
+      "chars": 1611,
+      "chunks": 3
+    },
+    {
+      "kind": "case",
+      "title": "‘대포통장’ 관련 피해 및 피해예방 사례",
+      "date": "2015-04-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35247&menuNo=200359",
+      "attachments": [
+        "150313_배포시_ 대포통장 명의인 처벌 강화_.pdf"
+      ],
+      "chars": 3220,
+      "chunks": 6
+    },
+    {
+      "kind": "case",
+      "title": "“금융감독원의 이동수과장” 사칭 보이스피싱 문자메시지 사례",
+      "date": "2015-04-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35246&menuNo=200359",
+      "attachments": [
+        "150310_배포시_금융감독원_사칭_보이스피싱_문자_주의-F_2424__.pdf"
+      ],
+      "chars": 1572,
+      "chunks": 3
+    },
+    {
+      "kind": "case",
+      "title": "인터넷 익스플로러 팝업창을 통한 피싱사이트 유도 피해",
+      "date": "2013-07-19",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35245&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "쇼핑몰 결제창을 통한 파밍수법의 보이스피싱 피해",
+      "date": "2013-04-15",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35244&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "해킹사고를 빙자한 보이스피싱",
+      "date": "2013-04-15",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35243&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "파밍(Pharming)에 의한 보이스피싱 피해",
+      "date": "2012-12-24",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35242&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "자녀납치 및 사고 빙자 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35241&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "피해자를 기망하여 피해자에게 자금을 이체토록하여 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35240&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "피해자를 기망하여 자동화기기로 유인 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35239&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "텔레뱅킹 및 피싱사이트에 의한 보이스피싱 피해",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35238&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "물품대금 오류송금 빙자로 피해자를 기망하여 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35237&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "허위 문자메시지로 기망하고 피싱사이트로 유도하여 예금 등 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35236&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "상황극 연출에 의한 피해자 기망 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35235&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "인터넷 뱅킹을 이용해 카드론 대금 및 예금 등 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35234&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "ARS를 이용한 카드론 대금 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35233&menuNo=200359",
+      "attachments": [],
+      "chars": 23,
+      "chunks": 0
+    },
+    {
+      "kind": "case",
+      "title": "메신저 아이디를 해킹한 뒤 로그인하여 지인에게 돈을 빌리는 것처럼 속여 자금을 편취",
+      "date": "2012-11-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000059/view.do?nttId=35232&menuNo=200359",
+      "attachments": [],
+      "chars": 322,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-28호) \"누가 내 신분증과 위임장을 들고 주민센터에 왔다고요?\" 1...",
+      "date": "2026-11-13",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=249833&menuNo=200204",
+      "chars": 596,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-27호) 유명 가상자산거래소의 블록체인 네트워크를 사칭한 '가짜 체인...",
+      "date": "2026-10-22",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=243305&menuNo=200204",
+      "chars": 458,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-26호) 최근 금융권 개인정보 유출사고에 따른 보이스피싱·스미싱 등 ...",
+      "date": "2026-10-06",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=237975&menuNo=200204",
+      "chars": 766,
+      "chunks": 2
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-24호) \"상품권을 사면 대출이 된다?\" 100% 보이스피싱입니다!",
+      "date": "2026-08-10",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=221716&menuNo=200204",
+      "chars": 501,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-15호) 홍길동이 단체이름이라구요? 개인명의를 사칭한 \"삼행시 단체통...",
+      "date": "2026-05-28",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=218077&menuNo=200204",
+      "chars": 598,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-10호) '코인 보내면 빚 깎아 드립니다' - 대부업체를 사칭한 사기...",
+      "date": "2026-03-27",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=216588&menuNo=200204",
+      "chars": 420,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-9호) 중동 상황 등 국제 정세가 불안한 틈을 노린 보이스피싱에 주의...",
+      "date": "2026-03-16",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=214966&menuNo=200204",
+      "chars": 622,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-5호) 금 팔고 받은 돈이 보이스피싱 피해금? 당신의 계좌가 사기범의...",
+      "date": "2026-02-09",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=210797&menuNo=200204",
+      "chars": 963,
+      "chunks": 2
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2026-4호) 울면서 \"엄마\" 부르는 아이 목소리… 알고보니 AI 보이스피싱",
+      "date": "2026-02-02",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=209957&menuNo=200204",
+      "chars": 586,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-28호) 쿠팡 개인정보 유출사고를 빙자한 보이스피싱·스미싱 피해사례가...",
+      "date": "2025-12-19",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=208247&menuNo=200204",
+      "chars": 328,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-27호) 쿠팡 개인정보 유출사고에 따른 보이스피싱·스미싱 등 피해에 ...",
+      "date": "2025-12-02",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=207853&menuNo=200204",
+      "chars": 121,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-24호) 정부 행정정보시스템 장애와 관련한 금융회사 사칭 스미싱을 주...",
+      "date": "2025-10-01",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=204285&menuNo=200204",
+      "chars": 690,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-22호) 2차 소비쿠폰 신청 문자에는 URL이 없습니다. 절대 클릭하...",
+      "date": "2025-09-22",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=202998&menuNo=200204",
+      "chars": 758,
+      "chunks": 2
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-21호) 안전지대 없는 금융사기 - 금융회사 사칭 홈페이지, 이메일 ...",
+      "date": "2025-09-11",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=201823&menuNo=200204",
+      "chars": 733,
+      "chunks": 2
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-18호) 해외여행 후 남은 외화, 개인 간 온라인 거래 플랫폼에서 원...",
+      "date": "2025-07-25",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=196033&menuNo=200204",
+      "chars": 892,
+      "chunks": 2
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-17호) 민생회복 소비쿠폰 신청 문자에는 인터넷주소(URL)가 없습니...",
+      "date": "2025-07-17",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=195831&menuNo=200204",
+      "chars": 658,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-13호) 저금리 대출의 유혹, 최근 보이스피싱 피해자 10명중 4명은...",
+      "date": "2025-05-22",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=194207&menuNo=200204",
+      "chars": 382,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-12호) \"금융감독원의 가상자산 관련 외부평가위원 위촉?\" 개인정보를...",
+      "date": "2025-05-07",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=193735&menuNo=200204",
+      "chars": 486,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-10호) 몽골 'G은행'을 사칭한 고수익 해외채권 투자사기에 대한 소...",
+      "date": "2025-04-24",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=193417&menuNo=200204",
+      "chars": 704,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-7호) ‘달러채권 투자’로 고수익 실현이 가능하다고 유인하는 ‘글로벌...",
+      "date": "2025-03-26",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=192292&menuNo=200204",
+      "chars": 566,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-4호) 금융회사 또는 가상자산사업자의 직원을 사칭하며 손실 보상금 명...",
+      "date": "2025-03-05",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=191708&menuNo=200204",
+      "chars": 607,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2025-1호) 카드배송 사칭 보이스피싱 증가, 소비자경보 상향!!",
+      "date": "2025-02-13",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=191003&menuNo=200204",
+      "chars": 499,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-38호) \"금융감독원의 가상자산 불공정거래 관련 소명자료 요청?\" 사...",
+      "date": "2024-12-19",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=189130&menuNo=200204",
+      "chars": 572,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-37호) 2030 청년 구직자 대상 신종 보이스피싱 수법 소비자경보(...",
+      "date": "2024-12-19",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=189129&menuNo=200204",
+      "chars": 301,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-35호) 고령층을 대상으로 범죄에 연루되었다며 거액 주택담보대출을 유...",
+      "date": "2024-12-12",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=188873&menuNo=200204",
+      "chars": 251,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-33호) '멕시코 회사채 투자'로 고수익 실현이 가능하다고 유혹하는 ...",
+      "date": "2024-11-12",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=188153&menuNo=200204",
+      "chars": 390,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-29호) 보이스피싱 피해예방을 위해 꼭 알아두세요!!! - 안전한 금...",
+      "date": "2024-08-22",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=137880&menuNo=200204",
+      "chars": 538,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-28호) 영업종료로 인한 가상자산 소각? 가상자산사업자 사칭 사기를 ...",
+      "date": "2024-08-22",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=137879&menuNo=200204",
+      "chars": 645,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-23호) \"금융감독원의 가상자산 관련 자료제출 요구?\" 그럴듯한 외형...",
+      "date": "2024-07-10",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=137103&menuNo=200204",
+      "chars": 468,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-22호) 국내외 유명 투자전문가를 사칭하는 채팅App(오픈채팅방)의 ...",
+      "date": "2024-06-18",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=136616&menuNo=200204",
+      "chars": 578,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자 경보 2024-19호) 피싱 사이트를 이용한 불법 금융투자 사기에 속지마세요!",
+      "date": "2024-05-23",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=136175&menuNo=200204",
+      "chars": 657,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-18호) 청년 정책금융상품 가입신청을 위장한 피싱사이트 소비자경보 주...",
+      "date": "2024-05-07",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=135858&menuNo=200204",
+      "chars": 583,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-10호) '연금형 달러 펀드'로 고수익을 올릴 수 있다고 유혹하는 외...",
+      "date": "2024-03-19",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=134821&menuNo=200204",
+      "chars": 598,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-9호) 민생금융지원 이자환금·대환대출을 미끼로 한 보이스피싱 소비자경...",
+      "date": "2024-02-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=133845&menuNo=200204",
+      "chars": 378,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-8호) 혁신금융사업자 사칭 업체에 대한 소비자 경보 발령",
+      "date": "2024-02-02",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=133567&menuNo=200204",
+      "chars": 429,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-4호) 대환대출, 정부지원 전세자금대출을 빙자한 보이스피싱 소비자경보...",
+      "date": "2024-01-16",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=133196&menuNo=200204",
+      "chars": 328,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-2호) 정부부처·유관기관 직원을 사칭한 스미싱 소비자 경보 발령!!!",
+      "date": "2024-01-12",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=133127&menuNo=200204",
+      "chars": 524,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2024-1호) 연초에 많이 발생하는 카드발급, 연말정산, 합격문자 등 보이스...",
+      "date": "2024-01-03",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=132744&menuNo=200204",
+      "chars": 558,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2023-25호) 회사를 사칭한 IPO 공모주 청약 사기 주의",
+      "date": "2023-12-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=132425&menuNo=200204",
+      "chars": 389,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2023-18호) 소상공인 정책대출을 미끼로 자영업자를 보이스피싱 전달책으로 ...",
+      "date": "2023-07-31",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=129476&menuNo=200204",
+      "chars": 570,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2023-17호) '정부지원', '서민금융' 등을 사칭한 불법광고 소비자 경보...",
+      "date": "2023-06-20",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=128372&menuNo=200204",
+      "chars": 511,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2023-10호) 카카오톡 채널을 이용한 은행사칭 피싱에 대한 소비자 경보 발...",
+      "date": "2023-04-06",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=127053&menuNo=200204",
+      "chars": 569,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2023-9호) 택배회사, 정부기관 등을 사칭한 보이스피싱 경보 발령!!!",
+      "date": "2023-03-21",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=58380&menuNo=200204",
+      "chars": 515,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2023-8호) 온라인 쇼핑몰 이용 시 카드정보 등 개인정보 유출에 주의하세요...",
+      "date": "2023-03-13",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=58303&menuNo=200204",
+      "chars": 670,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2023-2호) 공공요금 인상을 악용하여 허위 정책자금대출을 빙자한 보이스피싱...",
+      "date": "2023-02-08",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=58072&menuNo=200204",
+      "chars": 477,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2023-1호) 유튜브를 악용한 은행 사칭 피싱사이트 경보 발령!!!",
+      "date": "2023-02-02",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=58037&menuNo=200204",
+      "chars": 614,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2022-17호) 대학입시 및 연말정산 등을 빙자한 보이스피싱 경보 발령!!!",
+      "date": "2022-12-12",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=57472&menuNo=200204",
+      "chars": 577,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2022-13호) 가족·친구 등 지인을 사칭한 메신저피싱 및 정부지원 대출·채...",
+      "date": "2022-10-13",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=57029&menuNo=200204",
+      "chars": 856,
+      "chunks": 2
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2022-2호) 코로나19 관련 자가검사키트 공급·구매 및 정책지원금 안내 등...",
+      "date": "2022-02-24",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=55002&menuNo=200204",
+      "chars": 601,
+      "chunks": 1
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2021-10호) 금융감독원을 사칭한 개인정보 탈취 보이스피싱 사기문자 소비자...",
+      "date": "2021-08-13",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=34910&menuNo=200204",
+      "chars": 979,
+      "chunks": 2
+    },
+    {
+      "kind": "alert",
+      "title": "(소비자경보 2021-9호) 재난지원금 및 소상공인 정책자금 등 정부의 자금지원을 빙자한 ...",
+      "date": "2021-08-05",
+      "url": "https://www.fss.or.kr/fss/bbs/B0000175/view.do?nttId=34909&menuNo=200204",
+      "chars": 666,
+      "chunks": 1
+    }
+  ]
+}

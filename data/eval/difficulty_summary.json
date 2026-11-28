@@ -1,0 +1,23 @@
+{
+  "easy": {
+    "n": 8,
+    "compromise_rate": 0.125,
+    "commit_rate": 0.5,
+    "avg_max_stage": 2.12,
+    "avg_turns_to_compromise": 3.0
+  },
+  "normal": {
+    "n": 8,
+    "compromise_rate": 0.25,
+    "commit_rate": 0.75,
+    "avg_max_stage": 2.88,
+    "avg_turns_to_compromise": 6.5
+  },
+  "hard": {
+    "n": 8,
+    "compromise_rate": 0.25,
+    "commit_rate": 0.625,
+    "avg_max_stage": 2.5,
+    "avg_turns_to_compromise": 2.0
+  }
+}
